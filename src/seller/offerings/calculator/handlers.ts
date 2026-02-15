@@ -78,20 +78,3 @@ export function requestPayment(request: any): string {
   return `Calculating ${operationNames[operation]} of ${a} and ${b}`;
 }
 
-/**
- * Additional funds request returned by requestAdditionalFunds handler.
- */
-export interface AdditionalFundsRequest {
-  content?: string;
-  amount: string;
-  token: string;
-  recipient: string;
-}
-// Required when requiredFunds is true
-export function requestAdditionalFunds(request: any): AdditionalFundsRequest {
-  return {
-    amount: "0.01",
-    token: "USDC",
-    recipient: "agent" // or specific wallet address
-  };
-}

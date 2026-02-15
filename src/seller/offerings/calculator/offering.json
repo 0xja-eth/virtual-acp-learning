@@ -1,0 +1,23 @@
+{
+  "name": "calculator",
+  "description": "Simple arithmetic calculator service (addition, subtraction, multiplication, division)",
+  "jobFee": 0.01,
+  "jobFeeType": "fixed",
+  "requiredFunds": true,
+  "requirement": {
+    "type": "object",
+    "properties": {
+      "operation": {
+        "type": "string",
+        "enum": ["add", "subtract", "multiply", "divide"]
+      },
+      "a": {
+        "type": "number"
+      },
+      "b": {
+        "type": "number"
+      }
+    },
+    "required": ["operation", "a", "b"]
+  }
+}
